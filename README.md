@@ -71,8 +71,8 @@ For comparison, ViT-Base in the paper uses 12 layers, hidden size 768, and 12 he
 ## Run it
 
 ```bash
-git clone https://github.com/AIndrajith/vit-mnist.git
-cd vit-mnist
+git clone https://github.com/AIndrajith/Vision_Transformer_on_MNIST.git
+cd Vision_Transformer
 pip install -r requirements.txt
 jupyter notebook vision_transformer.ipynb
 ```

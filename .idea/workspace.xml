@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d1d9404d-1721-4f14-b925-f997d0ab95ff" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/Vision_Transformer.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Vision_Transformer.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/vision_transformer.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/vision_transformer.ipynb" afterDir="false" />
+    <list default="true" id="d1d9404d-1721-4f14-b925-f997d0ab95ff" name="Changes" comment="update notebook">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +22,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/AIndrajith/Vision_Transformer_on_MNIST.git",
+    "accountId": "a4b9f37b-1b96-45a8-9820-f410324367e8"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -72,11 +76,24 @@
       <workItem from="1796747560838" duration="1896000" />
       <workItem from="1796779387169" duration="4682000" />
       <workItem from="1796829982022" duration="2669000" />
-      <workItem from="1796872032730" duration="6817000" />
+      <workItem from="1796872032730" duration="7141000" />
     </task>
+    <task id="LOCAL-00001" summary="update notebook">
+      <option name="closed" value="true" />
+      <created>1796878976031</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796878976031</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="update notebook" />
+    <option name="LAST_COMMIT_MESSAGE" value="update notebook" />
   </component>
 </project>
