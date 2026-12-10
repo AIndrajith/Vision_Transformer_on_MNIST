@@ -12,8 +12,8 @@ venv/
 
 # IDE / OS
 .idea/
-.vscode/
 .DS_Store
 
 # Secrets
-.env
+config.bat
+node_modules
